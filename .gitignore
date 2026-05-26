@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv_mac/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+backend/.pytest_cache/
+backend/data/*.db
+backend/data/*.db-*
+backend/data/*.sqlite
+backend/build/
+backend/dist/
+
+# Node / Tauri
+frontend/node_modules/
+frontend/dist/
+frontend/src-tauri/target/
+frontend/src-tauri/gen/schemas/
+
+# Bundled backend binary — regenerated via scripts/build-backend.sh
+frontend/src-tauri/binaries/
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/

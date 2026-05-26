@@ -1,0 +1,1 @@
+"""Knowledge annotation bounded context."""
